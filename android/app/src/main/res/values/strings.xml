@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Realth</string>
+    <string name="title_activity_main">Realth</string>
+    <string name="package_name">com.realth.app</string>
+    <string name="custom_url_scheme">com.realth.app</string>
+</resources>
